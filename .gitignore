@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+config/settings.py
+config/settings_*.py
+!config/settings.example.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Data files (may contain sensitive info)
+data/*.xlsx
+data/*.csv
+data/*.xls
+!data/.gitkeep
+
+# Playwright
+playwright-report/
+test-results/
+screenshots/
+videos/
+
+# Docker
+docker-compose.override.yml
